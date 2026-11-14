@@ -15,7 +15,7 @@
 
 - 🎓 BS Computer Science, Mapúa University, 2025
 - 🔬 Focus: Machine Learning Applications
-- 💼 Seeking: Junior ML Engineer, Philippines or remote
+- 💼 Seeking: Machine Learning Roles, Philippines or remote
 - 📍 Pasay, Metro Manila, PH (UTC+08:00)
 
 ---
