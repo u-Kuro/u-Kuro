@@ -42,7 +42,7 @@ A system that connects to a user's anime tracking account, studies everything th
 
 [Live Website](https://kanshi.vercel.app) | [GitHub](https://github.com/u-Kuro/Kanshi-Anime-Recommender)
 
-**Ongoing migration:** XGBoost/Wasm ML · Solid.js web · Rust + Kotlin (UniFFI) Android.
+**Ongoing migration:** XGBoost/Wasm ML · Solid.js Web · Rust + Kotlin (UniFFI) Android.
 
 [Live Demo](https://kanshi-alpha.vercel.app) | [GitHub](https://github.com/u-Kuro/Kanshi-Anime-Recommender/tree/machine-learning)
 
